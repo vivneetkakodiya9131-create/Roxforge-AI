@@ -1,0 +1,6 @@
+{
+  "name": "RoxForge AI",
+  "description": "Enterprise AI App & Website Builder platform with Multi-AI provider orchestration, PostgreSQL persistence, automatic isolated Admin Panel generation, live preview, and deployment pipelines. Build Smart. Build Fast. Build Beyond Limits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
